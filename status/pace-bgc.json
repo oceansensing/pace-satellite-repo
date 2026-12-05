@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "product": "pace-bgc",
+ "title": "PACE OCI biogeochemistry: chlorophyll-a, phytoplankton carbon, POC and PIC",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:49:17Z",
+ "updated": "2026-12-04T14:50:18Z",
+ "hour": "2026-12-03T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-03T00:00:00Z"
+ ],
+ "files": {
+  "chl-pace-8d-age.json": {
+   "bytes": 4090999,
+   "sha256": "8633640ed9b0e4561d122703cc6dcfa1c8a353cb0db33f27240f410c791026a7"
+  },
+  "chl-pace-8d.json": {
+   "bytes": 5311514,
+   "sha256": "738ec07d74362e8c8be4b421144869af3a4e6df5bf97dff294ee7a97b12be9f0"
+  },
+  "chl-pace.json": {
+   "bytes": 5219875,
+   "sha256": "33176452465f41c70d08a74655a57a52b76d5d609406112f48e7761a72bc39ff"
+  },
+  "phytoc-pace-8d-age.json": {
+   "bytes": 4092892,
+   "sha256": "598e83e660185dda6e049127d4a160ba1b8715ae04174ddf39407acfc0b04c0b"
+  },
+  "phytoc-pace-8d.json": {
+   "bytes": 5112211,
+   "sha256": "31d79ae4ab1447e858e9064a4897ceb4cf38253a6270e30c63ca6b4b55733001"
+  },
+  "phytoc-pace.json": {
+   "bytes": 5164531,
+   "sha256": "eb3773bef3315160732497d68b7244fd44fe0ee83df3d7c294cf1a2f469cac02"
+  },
+  "pic-pace-8d-age.json": {
+   "bytes": 4088962,
+   "sha256": "cdee313efed0614a6b07236637cc9a7a93ee31263e1190eb8395ae180984bf35"
+  },
+  "pic-pace-8d.json": {
+   "bytes": 5381301,
+   "sha256": "0f1eec0eab4f4ef4ae052ef5a331800fa7877b5e914353c32b3977c1fab9f444"
+  },
+  "pic-pace.json": {
+   "bytes": 5233197,
+   "sha256": "b8d3908ee1ac74f13c294292ac8e3e18c5d1f0a9c4f232e32693d98723d30c94"
+  },
+  "poc-pace-8d-age.json": {
+   "bytes": 4091407,
+   "sha256": "8ca6654abe00ced45ea9315f631f01a39343967d321f4650425dcba493525650"
+  },
+  "poc-pace-8d.json": {
+   "bytes": 4492329,
+   "sha256": "686800f3c33fafb27a7582afc002194886c80907c661f80237248b7162536a0b"
+  },
+  "poc-pace.json": {
+   "bytes": 5003624,
+   "sha256": "3bb9460735fdd10da91ac0a4376aecfbe466787a30356357853df8a1a9f4f7a3"
+  }
+ },
+ "tiles": {
+  "tiles-chl-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-chl-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-chl-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-phytoc-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-phytoc-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-phytoc-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pic-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pic-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pic-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-poc-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-poc-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-poc-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

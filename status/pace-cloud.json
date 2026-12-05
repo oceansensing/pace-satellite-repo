@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "product": "pace-cloud",
+ "title": "PACE OCI cloud cover, top height, optical thickness and particle size",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:49:17Z",
+ "updated": "2026-12-04T16:59:22Z",
+ "hour": "2026-12-03T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-03T00:00:00Z"
+ ],
+ "files": {
+  "cer-pace-8d-age.json": {
+   "bytes": 2756824,
+   "sha256": "dda3a80c2d2f67853630d61b550761d8e89bd62b488438a545dcfa4a4fe17715"
+  },
+  "cer-pace-8d.json": {
+   "bytes": 5006390,
+   "sha256": "226bef18bde3ac28ce02abe3baf5155935765429c1ca480965b2eb9a1aa0da25"
+  },
+  "cer-pace.json": {
+   "bytes": 4984603,
+   "sha256": "2b3a4fad5cfb7230acb928a48c44fea1160b5ceb91abe447883ae630ac6cfab7"
+  },
+  "cloud-pace-8d-age.json": {
+   "bytes": 2699883,
+   "sha256": "6eb6f16b5d638082fc265525d1ed0de9fe5fa4a5bbe490b0a06a6a21b0c2fd03"
+  },
+  "cloud-pace-8d.json": {
+   "bytes": 4931127,
+   "sha256": "88cd891da7d5895c02b490d75aed6969f094572d3a0cbf22f827dc4ca7a0fc6f"
+  },
+  "cloud-pace.json": {
+   "bytes": 3587164,
+   "sha256": "729e4fef5fc9724a6d92c52c82e2277cff2544e54a5b5510e59ff37669caca02"
+  },
+  "cot-pace-8d-age.json": {
+   "bytes": 2756821,
+   "sha256": "8202b9841b82922be4c99e601f5b1adf536d0684aee0b3a655d5fbe4f00233de"
+  },
+  "cot-pace-8d.json": {
+   "bytes": 3993607,
+   "sha256": "322ad850ff523dd07c539037a759d54eedf078875ccb7c02cc1afcde8e70ab34"
+  },
+  "cot-pace.json": {
+   "bytes": 4418165,
+   "sha256": "3a7bd1093af97fb5d5c230305f394d6db4ab8335942ce4c776e3e2f7719cb414"
+  },
+  "cth-pace-8d-age.json": {
+   "bytes": 2712460,
+   "sha256": "2b0e116290bc21baaf52c01e4ffb5d259a63a060dacd09885aa30b44241c2573"
+  },
+  "cth-pace-8d.json": {
+   "bytes": 4209532,
+   "sha256": "e300dd41e48d2415590484602b828e7c1b3b72183dc3bb98f3abcbb99560f63d"
+  },
+  "cth-pace.json": {
+   "bytes": 4389737,
+   "sha256": "e2ce92f30da13598434ceb37782ab6f7a56eda22ff2573a062133d7ac625f46f"
+  }
+ },
+ "tiles": {
+  "tiles-cer-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cer-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cer-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

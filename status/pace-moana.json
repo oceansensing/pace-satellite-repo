@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "product": "pace-moana",
+ "title": "PACE OCI picoplankton (MOANA): Prochlorococcus, Synechococcus, picoeukaryotes, Atlantic",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:49:17Z",
+ "updated": "2026-12-04T18:46:57Z",
+ "hour": "2026-12-03T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-03T00:00:00Z"
+ ],
+ "files": {
+  "peuk-pace-8d-age.json": {
+   "bytes": 991199,
+   "sha256": "e1d3ff526b12795687d51f50bd06e6c920bdc6a8db4605f7a1e22787b4ed3dfc"
+  },
+  "peuk-pace-8d.json": {
+   "bytes": 1216180,
+   "sha256": "cd2bd1ce95c10813906043091c0d9a96623246e46e80be5edc961ec62d1b3e12"
+  },
+  "peuk-pace.json": {
+   "bytes": 1225678,
+   "sha256": "9c6a07e6fc17604d0d7ead285a4ab5c79e07cbd77d889dcb8b744138cdc373c5"
+  },
+  "pro-pace-8d-age.json": {
+   "bytes": 992230,
+   "sha256": "4dfbf57c71d13ed104cd48a8fa4e16a932ebad46a2ebaecd001ef6d29681da12"
+  },
+  "pro-pace-8d.json": {
+   "bytes": 1333768,
+   "sha256": "eb26e9e3cb28fc79b4abb8027410693899a52bbfe86fdad0012e27626196dbd3"
+  },
+  "pro-pace.json": {
+   "bytes": 1259818,
+   "sha256": "bdbdfb4f83a4849f5de1e767072618a62936a66423c95e9d828185e45c3e669c"
+  },
+  "syn-pace-8d-age.json": {
+   "bytes": 991198,
+   "sha256": "79b4d236fdde1458aba4e700ce72d721fe3e41d6b08e61d34f1531f3dd19deb4"
+  },
+  "syn-pace-8d.json": {
+   "bytes": 1249047,
+   "sha256": "65f33d4c37a77005bf579ea5fba9fd702c416f4d83158c5373a36111f6317ddd"
+  },
+  "syn-pace.json": {
+   "bytes": 1232389,
+   "sha256": "644ff478e9fc5860291b0c8ce1cbeacb6b76bfe8df77891f1f770c59ecaaf8be"
+  }
+ },
+ "tiles": {
+  "tiles-peuk-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-peuk-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-peuk-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pro-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pro-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-pro-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-syn-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-syn-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-syn-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

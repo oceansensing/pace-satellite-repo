@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "product": "pace-npp",
+ "title": "PACE OCI net primary production (CAFE)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T12:49:17Z",
+ "updated": "2026-12-04T20:47:08Z",
+ "hour": "2026-12-02T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-02T00:00:00Z"
+ ],
+ "files": {
+  "npp-pace-8d-age.json": {
+   "bytes": 4096501,
+   "sha256": "2c0d2e06c78619fb94f465bec931032d4e00609e052bea4c4da71f3bcc3501b1"
+  },
+  "npp-pace-8d.json": {
+   "bytes": 4836001,
+   "sha256": "ed6a7c680dac70e0d779e775ea562ce4725875c71776bd52218f93e116ce1261"
+  },
+  "npp-pace.json": {
+   "bytes": 5094413,
+   "sha256": "67bd8c0b75abf42d863246200eb1bda1fd485ec93d0545aafff39122d06d942c"
+  }
+ },
+ "tiles": {
+  "tiles-npp-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-npp-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-npp-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

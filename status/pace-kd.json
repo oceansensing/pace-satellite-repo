@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "product": "pace-kd",
+ "title": "PACE OCI diffuse attenuation at 490 nm",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T18:48:08Z",
+ "updated": "2026-12-11T13:10:42Z",
+ "hour": "2026-12-10T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-10T00:00:00Z"
+ ],
+ "files": {
+  "kd490-pace-8d-age.json": {
+   "bytes": 4112484,
+   "sha256": "e3a54344e66249cd9ecf02462e735ad48938e01a1eede9a2895691a43c33779f"
+  },
+  "kd490-pace-8d.json": {
+   "bytes": 5495582,
+   "sha256": "446da981c17b8e0dbc3176fb0c34ce5336a476aaa51d84e6324efed4172cf548"
+  },
+  "kd490-pace.json": {
+   "bytes": 5258674,
+   "sha256": "d4a415808480b48ab74ff81ed42ab4805944ab6326aead812099a5fd76b6d753"
+  }
+ },
+ "tiles": {
+  "tiles-kd490-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-kd490-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-kd490-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

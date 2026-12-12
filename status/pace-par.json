@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "product": "pace-par",
+ "title": "PACE OCI photosynthetically available radiation",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T18:48:08Z",
+ "updated": "2026-12-11T15:03:13Z",
+ "hour": "2026-12-09T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-09T00:00:00Z"
+ ],
+ "files": {
+  "par-pace-8d-age.json": {
+   "bytes": 3503695,
+   "sha256": "7f90ecd5bbc860bb955160fc23a0a10783cc791ed813d473a00a26225f0db9bc"
+  },
+  "par-pace-8d.json": {
+   "bytes": 5016762,
+   "sha256": "b019a367ef97568c466c45a801dcb801949d6a31561a5253b51f0954b763eb31"
+  },
+  "par-pace.json": {
+   "bytes": 5051767,
+   "sha256": "3110fff405ca46e8a811228f7f8c20b26740a2791e58ceccae9d003728911c5d"
+  }
+ },
+ "tiles": {
+  "tiles-par-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-par-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-par-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

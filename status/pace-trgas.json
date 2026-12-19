@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "product": "pace-trgas",
+ "title": "PACE OCI total ozone and nitrogen dioxide",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T10:45:39Z",
+ "updated": "2026-12-18T12:50:41Z",
+ "hour": "2026-12-16T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-16T00:00:00Z"
+ ],
+ "files": {
+  "no2-pace-8d-age.json": {
+   "bytes": 3421654,
+   "sha256": "877559e31c5e6553999dbf98f6df40c08960f0026108744872c32319e0eba204"
+  },
+  "no2-pace-8d.json": {
+   "bytes": 5113821,
+   "sha256": "fa02b35348797965f7a5f0dbc1ee894d05ac9c57a290ae40c4fe88c08566a722"
+  },
+  "no2-pace.json": {
+   "bytes": 5153365,
+   "sha256": "3569426debf8f4e62bfa56aa251a8b3cfce3ef3072840c4b0cebc1948f9854c2"
+  },
+  "o3-pace-8d-age.json": {
+   "bytes": 2817735,
+   "sha256": "dd6f2d123594f1d34eaee886ce62f8a79cea89598377ccf490cbea3d3a59ec07"
+  },
+  "o3-pace-8d.json": {
+   "bytes": 4395504,
+   "sha256": "91b656170dfd0721b0faf7cdf3ed6f44b046e7b203c225d22809232e729e27ed"
+  },
+  "o3-pace.json": {
+   "bytes": 4434399,
+   "sha256": "fafa42bc608b1f38313704341a27dc723dc9d8177ed82c6c704b5ca0d5cb5cb4"
+  }
+ },
+ "tiles": {
+  "tiles-no2-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-no2-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-no2-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o3-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o3-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-o3-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

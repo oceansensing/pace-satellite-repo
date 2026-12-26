@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T18:45:12Z",
+ "mode": "full",
+ "products": {
+  "pace-bgc": {
+   "tile_key": "v2-pace-bgc-20261225-NRTV32"
+  },
+  "pace-moana": {
+   "tile_key": "v2-pace-moana-20261225-NRTV32"
+  },
+  "pace-npp": {
+   "tile_key": "v2-pace-npp-20261223-NRTV32"
+  },
+  "pace-aop": {
+   "tile_key": "v2-pace-aop-20261225-NRTV32"
+  },
+  "pace-kd": {
+   "tile_key": "v2-pace-kd-20261225-NRTV32"
+  },
+  "pace-par": {
+   "tile_key": "v2-pace-par-20261224-NRTV32",
+   "held_key": "v2-pace-par-20261223-NRTV32"
+  },
+  "pace-iop": {
+   "tile_key": "v2-pace-iop-20261225-NRTV32"
+  },
+  "pace-aer": {
+   "tile_key": "v2-pace-aer-20261225-NRTV31",
+   "held_key": "v2-pace-aer-20261224-NRTV31"
+  },
+  "pace-trgas": {
+   "tile_key": "v2-pace-trgas-20261225-NRTV30",
+   "held_key": "v2-pace-trgas-20261224-NRTV30"
+  },
+  "pace-cloud": {
+   "tile_key": "v2-pace-cloud-20261225-NRTV31"
+  }
+ }
+}

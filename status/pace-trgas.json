@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "product": "pace-trgas",
+ "title": "PACE OCI total ozone and nitrogen dioxide",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:48:22Z",
+ "began": "2026-12-26T18:47:29Z",
+ "updated": "2026-12-26T17:04:14Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "no2-pace-8d-age.json": {
+   "bytes": 4441739,
+   "sha256": "5e3062df1076038871f9ba7d324fff913acd836873d800024585e8458b5857fe"
+  },
+  "no2-pace-8d.json": {
+   "bytes": 6151326,
+   "sha256": "f9b395f6bdc874248369bee8a3140cd2d83d30f7c5a5bacd8277088a8e1c562e"
+  },
+  "no2-pace.json": {
+   "bytes": 6190152,
+   "sha256": "7a6083db5e53d050d46e1e6761d412ffcbb034588b5a1ea9a3c01c78bce4b567"
+  },
+  "o3-pace-8d-age.json": {
+   "bytes": 3862403,
+   "sha256": "998a34772e176eedd473f3162857513d81686eca0c6d09e43c7dd87ef5423d68"
+  },
+  "o3-pace-8d.json": {
+   "bytes": 5434972,
+   "sha256": "e869fac3a8509fbba3157db5103e11f760cc4cea680c1e4a7c106767b575d1a3"
+  },
+  "o3-pace.json": {
+   "bytes": 5479226,
+   "sha256": "0bbe6c8266f52e947e91be708f74e3c1528cff1f1b8d0fab80f43f2bb8148755"
+  }
+ },
+ "tiles": {
+  "tiles-o3-pace": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  },
+  "tiles-o3-pace-8d": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  },
+  "tiles-o3-pace-8d-age": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  },
+  "tiles-no2-pace": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  },
+  "tiles-no2-pace-8d": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  },
+  "tiles-no2-pace-8d-age": {
+   "state": "absent",
+   "reason": "no build: its grids are still the published hour and the probe named another, so a build would make tiers no grid is"
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "product": "pace-iop",
+ "title": "PACE OCI inherent optical properties at 442 nm",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:48:22Z",
+ "began": "2026-12-26T18:46:56Z",
+ "updated": "2026-12-26T17:04:14Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "adg442-pace-8d-age.json": {
+   "bytes": 4158826,
+   "sha256": "aae7bc66eabfd8c457c66b1f515f0d8f2612d182adcef5abcf88c89dc22fd01d"
+  },
+  "adg442-pace-8d.json": {
+   "bytes": 5738861,
+   "sha256": "c9ff11d3e36314472c24096215141a59a31e6cb010bf015f15da90e235060127"
+  },
+  "adg442-pace.json": {
+   "bytes": 5310727,
+   "sha256": "f1136ce026b37f583e2bf86bc03235edd0b90a8725045a1f96b46047ce9ef081"
+  },
+  "aph442-pace-8d-age.json": {
+   "bytes": 4163131,
+   "sha256": "b0daeea6bb52081b75747c3bdb9a0d20fe58151abdfce671ec5c9bdec6747f68"
+  },
+  "aph442-pace-8d.json": {
+   "bytes": 5586633,
+   "sha256": "94e13bea50a1c3cabbb663166fc9afc299b806652cc0aa302bb9b8a0542cf2a0"
+  },
+  "aph442-pace.json": {
+   "bytes": 5280717,
+   "sha256": "e8bb0bb5d74f97b37e630cdbe6669b465079caa20bbd7e15083be721f6ccc7be"
+  },
+  "bbp442-pace-8d-age.json": {
+   "bytes": 4155169,
+   "sha256": "37b02abd2155d114488717cae55c54769c969adc7359ef64af1e61b29ed20d91"
+  },
+  "bbp442-pace-8d.json": {
+   "bytes": 5838152,
+   "sha256": "c72fd25f5f3b6614b24a4617a5507744916e00aa8f3d409e51f22aa2e1028353"
+  },
+  "bbp442-pace.json": {
+   "bytes": 5337666,
+   "sha256": "71380292e92b6a9918e19ca605e6d62fd55325372d73923d99f0c9314df84a14"
+  }
+ },
+ "tiles": {
+  "tiles-adg442-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-adg442-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-adg442-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-aph442-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-aph442-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-aph442-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-bbp442-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-bbp442-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-bbp442-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

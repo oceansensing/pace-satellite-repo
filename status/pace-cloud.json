@@ -1,0 +1,116 @@
+{
+ "schema": 1,
+ "product": "pace-cloud",
+ "title": "PACE OCI cloud cover, top height, optical thickness and particle size",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:48:22Z",
+ "began": "2026-12-26T18:47:30Z",
+ "updated": "2026-12-26T17:04:14Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "cer-pace-8d-age.json": {
+   "bytes": 2792083,
+   "sha256": "bec27ca4d4369810e004e9dfe8c9f00e6c127f7ffce6498fcc8a17ff76048337"
+  },
+  "cer-pace-8d.json": {
+   "bytes": 5002533,
+   "sha256": "bf0e512eb56062961cda68e923a876b5ade8bf17b5ccef824d3956b71c39d5f8"
+  },
+  "cer-pace.json": {
+   "bytes": 4978318,
+   "sha256": "dd3195cf4e6e9195387c1801e5c4430b51d203a1fe63f38aacea29ed0c88ec71"
+  },
+  "cloud-pace-8d-age.json": {
+   "bytes": 2739231,
+   "sha256": "c7582d1bb5d3ecce9cd67a90862e74f9f545e64e2410ec6584d8282bf3babd79"
+  },
+  "cloud-pace-8d.json": {
+   "bytes": 4902779,
+   "sha256": "03af4a64d4d8c23c91a35f03beb4a11b4bb67883c09c9c50f103ed2e1ddb14d1"
+  },
+  "cloud-pace.json": {
+   "bytes": 3563728,
+   "sha256": "ce48446f664ce05297c73039b6d8c1937670d6a76aaf365b1f11ff57ec35332f"
+  },
+  "cot-pace-8d-age.json": {
+   "bytes": 2792083,
+   "sha256": "548bfc6e26dc9764673d2e83e4f6a353b9aa517c301ef12d2e6c151f3bce61f9"
+  },
+  "cot-pace-8d.json": {
+   "bytes": 3990906,
+   "sha256": "5b56be18df5d24400a9e8eade69dcefe8ab73435c95192865c37d752075707ab"
+  },
+  "cot-pace.json": {
+   "bytes": 4399847,
+   "sha256": "d8cd7f1afea61b6a17586a315e27decc9112fade75fe0053e79259fc4fc4b9c4"
+  },
+  "cth-pace-8d-age.json": {
+   "bytes": 2753920,
+   "sha256": "d64f88de9e0a19eb0f69585598407464c1b86193e1daaf4671ad6df02c3e918b"
+  },
+  "cth-pace-8d.json": {
+   "bytes": 4223144,
+   "sha256": "c32eb050eda8ac864d56222f33dac090729458776c1de88a88eb41beb0f067f7"
+  },
+  "cth-pace.json": {
+   "bytes": 4408711,
+   "sha256": "a07da2cbd3480d2302a1356dcc200e1b502558fa23fc2b6c7317f1578aba8942"
+  }
+ },
+ "tiles": {
+  "tiles-cer-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cer-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cer-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cloud-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cot-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-cth-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

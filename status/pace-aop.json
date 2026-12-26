@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "product": "pace-aop",
+ "title": "PACE OCI fluorescence line height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T18:48:22Z",
+ "began": "2026-12-26T18:45:51Z",
+ "updated": "2026-12-26T17:04:14Z",
+ "hour": "2026-12-25T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-25T00:00:00Z"
+ ],
+ "files": {
+  "nflh-pace-8d-age.json": {
+   "bytes": 4167452,
+   "sha256": "20f96d7cda99dcd0d5417c364c1ccd565379ae31aa2ff7039484641957675132"
+  },
+  "nflh-pace-8d.json": {
+   "bytes": 5451646,
+   "sha256": "491e2f65f53d5ac496ad32cb37936c81686f84f6f6e9389d854732bdf87ec63b"
+  },
+  "nflh-pace.json": {
+   "bytes": 5247460,
+   "sha256": "f65739af0d329997c18f1f748d69e3bd2442085df4d2f67ad9c3953339dc48c8"
+  }
+ },
+ "tiles": {
+  "tiles-nflh-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-nflh-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-nflh-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

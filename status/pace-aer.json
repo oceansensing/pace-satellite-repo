@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "product": "pace-aer",
+ "title": "PACE OCI aerosol optical depth and UV aerosol index, 0.1 degree",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T10:46:44Z",
+ "began": "2027-01-02T10:45:47Z",
+ "updated": "2027-01-02T00:52:45Z",
+ "hour": "2026-12-31T00:00:00Z",
+ "modelRun": null,
+ "source": "NASA OB.DAAC, PACE OCI",
+ "hours": [
+  "2026-12-31T00:00:00Z"
+ ],
+ "files": {
+  "aod550-pace-8d-age.json": {
+   "bytes": 2393913,
+   "sha256": "a9407dd3e6f948732548767e4bba370b38833c2d7459641198dc068e2bcce269"
+  },
+  "aod550-pace-8d.json": {
+   "bytes": 3552396,
+   "sha256": "9bb92cf2f8a8835010d4c025001da685a31f33ac2e3e0c6923d9cf515be2ac0e"
+  },
+  "aod550-pace.json": {
+   "bytes": 3585405,
+   "sha256": "69c71c1f7a9b497c5b1b9a8d8644fafe7fae3fa5ce94c62bf8de25e8deaea73b"
+  },
+  "uvai-pace-8d-age.json": {
+   "bytes": 1897747,
+   "sha256": "e1c10ef121bba17eb5dcef98875e1d6d8a5832b77607a462f13c3edafe9348bc"
+  },
+  "uvai-pace-8d.json": {
+   "bytes": 3182535,
+   "sha256": "63450a0a9afa9c6aea96d868a4e22a5a80fceb3c06bd9ba63c7b5cc50ae79ea8"
+  },
+  "uvai-pace.json": {
+   "bytes": 3237053,
+   "sha256": "09f330e5f506c4422b766ff3d1374a1fe79027d02eb11c92a02648b4cd1e3ad4"
+  }
+ },
+ "tiles": {
+  "tiles-aod550-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-aod550-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-aod550-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-uvai-pace": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-uvai-pace-8d": {
+   "state": "kept",
+   "reason": null
+  },
+  "tiles-uvai-pace-8d-age": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
